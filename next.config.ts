@@ -1,9 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  trailingSlash: true,
   cacheComponents: true,
   partialPrefetching: true,
+  transpilePackages: ["next-mdx-remote"],
   turbopack: {
     rules: {
       "*.css": {

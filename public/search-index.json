@@ -1,0 +1,46 @@
+[
+  {
+    "title": "Base64 Encoder & Decoder",
+    "summary": "Convert UTF-8 text and Base64 values locally in your browser.",
+    "route": "/tools/base64-encoder-decoder/",
+    "contentType": "Developer tool",
+    "category": "Developer Tools",
+    "subject": "",
+    "tags": [],
+    "content": "base64 encode decode utf-8 text encoding"
+  },
+  {
+    "title": "Choose a reliable Playwright locator",
+    "summary": "Practice selecting an accessible locator and visible-state assertion for a sign-in button.",
+    "route": "/lab/playwright-locator-assertion/",
+    "contentType": "Lab exercise",
+    "category": "Interactive Lab",
+    "subject": "Playwright",
+    "tags": [
+      "Playwright",
+      "Locators",
+      "Assertions"
+    ],
+    "content": "choose a locator and assertion that identify the page's primary sign-in action from a user's perspective. a role and accessible name describe what the control is and how it is identified by the user. a visibility assertion checks the rendered result rather than only dom attachment."
+  },
+  {
+    "title": "JSON Formatter & Validator",
+    "summary": "Format JSON for readability and identify syntax errors with useful position information.",
+    "route": "/tools/json-formatter-validator/",
+    "contentType": "Developer tool",
+    "category": "Developer Tools",
+    "subject": "",
+    "tags": [],
+    "content": "json parse syntax validation formatter"
+  },
+  {
+    "title": "UUID Generator",
+    "summary": "Generate one or multiple standards-compliant UUID v4 values.",
+    "route": "/tools/uuid-generator/",
+    "contentType": "Developer tool",
+    "category": "Developer Tools",
+    "subject": "",
+    "tags": [],
+    "content": "uuid unique identifier generator version 4"
+  }
+]
